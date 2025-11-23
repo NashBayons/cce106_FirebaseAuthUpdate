@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "96472603386",
+    "project_id": "notesflutter-48b9b",
+    "storage_bucket": "notesflutter-48b9b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:96472603386:android:d226c774b3e4d432e44743",
+        "android_client_info": {
+          "package_name": "com.example.notes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBxro3p-Yzh9v-_dJuU9Czefle8A4uscLs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
