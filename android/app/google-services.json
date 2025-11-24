@@ -12,7 +12,12 @@
           "package_name": "com.example.notes"
         }
       },
-      "oauth_client": [],
+      "oauth_client": [
+        {
+          "client_id": "96472603386-kvv0ditbs88qrjuuqehip9ia9vn65nku.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
       "api_key": [
         {
           "current_key": "AIzaSyBxro3p-Yzh9v-_dJuU9Czefle8A4uscLs"
@@ -20,7 +25,12 @@
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": []
+          "other_platform_oauth_client": [
+            {
+              "client_id": "96472603386-kvv0ditbs88qrjuuqehip9ia9vn65nku.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
         }
       }
     }
